@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="#E53935"/>
+  <text x="50" y="65" font-family="Arial, sans-serif" font-size="45" font-weight="bold" fill="white" text-anchor="middle">B</text>
+  <path d="M60 20 Q70 15 75 20" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M65 25 Q75 20 80 25" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
